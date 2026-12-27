@@ -1,0 +1,37 @@
+{
+  "title": "Steal an Egg Mutations & Multipliers Open Dataset (22 Verified Multipliers & HTML5 Edition Metadata)",
+  "upload_type": "dataset",
+  "description": "<p>An open, structured CC-BY-4.0 reference dataset documenting all <strong>22 tracked Steal an Egg mutation multipliers</strong> (from Silver 1.2x through Rainbow 3.5x), Dragon Forge / Shrine / Fuse Machine / event unlock costs, multiplicative pet income equations, and technical metadata for 6 directly playable HTML5 WebGL browser editions.</p><p><strong>Contents:</strong></p><ul><li><code>data/mutations.csv</code> &amp; <code>data/mutations.json</code> — complete 22-mutation table with multiplier ranges, unlock requirements, and natural hatch odds.</li><li><code>data/browser-editions.json</code> — side-by-side specifications for 6 HTML5 WebGL browser editions and verified promo-code status (0 active codes as of December 27, 2026).</li><li><code>scripts/calc_income.py</code> — zero-dependency Python 3 verifier for multiplicative pet income, 12-slot pen rosters, 2x booster stacking, and upgrade break-even payback timers.</li></ul><p><strong>Live Interactive Reference:</strong> <a href=\"https://playstealanegg.com/calculator\">Play Steal an Egg Income &amp; Mutation Calculator</a> | <a href=\"https://playstealanegg.com/pets\">Pets &amp; 22 Mutations Index</a> | <a href=\"https://playstealanegg.com/\">Play Steal an Egg Online</a></p>",
+  "creators": [
+    {
+      "name": "Play Steal an Egg Team",
+      "affiliation": "Play Steal an Egg (playstealanegg.com)"
+    }
+  ],
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "steal an egg",
+    "game economy",
+    "mutation multipliers",
+    "incremental game math",
+    "html5 webgl",
+    "open dataset"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://playstealanegg.com/calculator",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://playstealanegg.com/pets",
+      "relation": "isDocumentedBy",
+      "resource_type": "publication-technicalnote"
+    },
+    {
+      "identifier": "https://playstealanegg.com/",
+      "relation": "isReferencedBy",
+      "resource_type": "other"
+    }
+  ]
+}
