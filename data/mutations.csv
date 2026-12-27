@@ -1,0 +1,23 @@
+key,name,multiplier,min_multiplier,max_multiplier,category,source,currency_cost,natural_chance_pct,verified_date
+rainbow,Rainbow,3.5,3.5,3.5,Core Roll,Natural hatch or Fuse Machine,None,1,2026-12-27
+aurora,Aurora,3.2,3.2,3.2,Dragon Forge,Dragon Forge,300 Aurora Fragments,,2026-12-27
+frostbite,Frostbite,3.0,3.0,3.0,Dragon Forge,Dragon Forge,400 Frostbite Fragments,,2026-12-27
+parasite,Parasite,3.0,3.0,3.0,Event,Parasite Eggs / Hungry Monster event,Event drop,,2026-12-27
+candycane,Candycane,3.0,3.0,3.0,Seasonal,Christmas World seasonal event,Seasonal event,,2026-12-27
+wanted,Wanted,2.9,2.9,2.9,Workbench,Gunner's Workbench,200 Scrap,,2026-12-27
+maple,Maple,2.9,2.9,2.9,Seasonal,Turkey Shop,200 Feathers,,2026-12-27
+enchanted,Enchanted,2.8,2.75,2.85,Shrine,Mutation Shrine,Shrine roll,,2026-12-27
+arctic,Arctic,2.8,2.8,2.8,Dragon Forge,Dragon Forge,650 Arctic Fragments,,2026-12-27
+thunderous,Thunderous,2.75,2.75,2.75,Cave Shop,Stormheart Cave,150 Sparks,,2026-12-27
+spectral,Spectral,2.75,2.75,2.75,Event Shop,Halloween / Ghost Shop,500 Souls,,2026-12-27
+nitro,Nitro,2.75,2.75,2.75,Event Shop,Race Shop,475 Trophies,,2026-12-27
+scrambled,Scrambled,2.75,2.75,2.75,Lab Shop,Dr. Scramble Lab,475 Samples,,2026-12-27
+fractured,Fractured,2.75,2.75,2.75,Boss Shop,Rift Boss Shop,Boss exchange,,2026-12-27
+golden,Golden,2.5,2.5,2.5,Core Roll,Natural hatch or Fuse Machine,None,4,2026-12-27
+spirit-bloom,Spirit Bloom,2.5,2.5,2.5,Incubator,Sakura Incubator (rare bloom),Sakura Incubator,,2026-12-27
+dark-matter,Dark Matter,2.5,2.5,2.5,Space Shop,Void / Space vendor,1750 Void Pearls,,2026-12-27
+abducted,Abducted,2.5,2.5,2.5,Event Shop,UFO Event,500 UFO Debris,,2026-12-27
+blacklisted,Blacklisted,2.5,2.5,2.5,Vendor,Slick Rick special vendor,Special vendor,,2026-12-27
+musical,Musical,2.5,2.5,2.5,Event,Concert limited event,Limited event,,2026-12-27
+bloom,Bloom,1.25,1.25,1.25,Incubator,Sakura Incubator (common bloom),Sakura Incubator,,2026-12-27
+silver,Silver,1.2,1.2,1.2,Core Roll,Natural hatch or Fuse Machine,None,6,2026-12-27

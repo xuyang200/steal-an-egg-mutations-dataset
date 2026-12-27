@@ -1,0 +1,57 @@
+{
+  "verified_date": "2026-12-27",
+  "hub_url": "https://playstealanegg.com/games",
+  "codes_status": {
+    "roblox_active_codes": 0,
+    "roblox_expired_codes": 0,
+    "browser_text_codes": 0,
+    "reference": "https://playstealanegg.com/codes"
+  },
+  "html5_browser_editions": [
+    {
+      "title": "Steal an Egg 3D",
+      "url": "https://playstealanegg.com/",
+      "orientation": "Portrait & Landscape",
+      "pets_or_animals": 141,
+      "auto_save": true,
+      "signature_mechanics": ["Rival AI bots", "Speed training", "Character customization", "No Roblox client required"]
+    },
+    {
+      "title": "Steals Eggs From Animals",
+      "url": "https://playstealanegg.com/games/steals-eggs-from-animals",
+      "orientation": "Landscape",
+      "zones": 7,
+      "pets_or_animals": "25+",
+      "signature_mechanics": ["7 guarded wildlife territories", "Speed upgrades", "Safe home pen income"]
+    },
+    {
+      "title": "Obby Eggs: Grab, Escape",
+      "url": "https://playstealanegg.com/games/obby-eggs-grab-escape",
+      "orientation": "Landscape",
+      "biomes": 10,
+      "signature_mechanics": ["Gorilla King guardian", "Day-night cycle", "Bat & dynamite defense", "Fusion Machine"]
+    },
+    {
+      "title": "Smash and Steal an Egg!",
+      "url": "https://playstealanegg.com/games/smash-and-steal-an-egg",
+      "orientation": "Landscape",
+      "zones": 9,
+      "pets_or_animals": 72,
+      "offline_earnings": true,
+      "signature_mechanics": ["Forest to Galaxy pickaxe progression", "Identical animal merging", "30-minute Titanic Egg event"]
+    },
+    {
+      "title": "Steal All Eggs",
+      "url": "https://playstealanegg.com/games/steal-all-eggs",
+      "orientation": "Portrait & Landscape",
+      "languages": 9,
+      "signature_mechanics": ["Dual mode (Steal An Egg + Break An Egg)", "Night Event special eggs", "9 UI languages"]
+    },
+    {
+      "title": "Obby: Steal an Egg - The Great Escape",
+      "url": "https://playstealanegg.com/games/obby-steal-an-egg-escape",
+      "orientation": "Landscape",
+      "signature_mechanics": ["Treadmill speed upgrades", "Incubator hatching", "Glowing mutated & oversized eggs", "Base defense & leaderboards"]
+    }
+  ]
+}
