@@ -1,5 +1,7 @@
 # Steal an Egg Mutations & Multipliers Open Dataset (`CC-BY-4.0`)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25685715.svg)](https://doi.org/10.5281/zenodo.25685715)
+
 An open, structured, zero-fluff reference dataset of all **22 tracked Steal an Egg mutation multipliers**, fragment/event unlock costs, multiplicative income formulas, and HTML5 browser edition metadata (verified December 27, 2026).
 
 - **Interactive Web Calculator:** [Play Steal an Egg Income & Mutation Calculator](https://playstealanegg.com/calculator)
