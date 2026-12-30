@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Reference CLI calculator for Steal an Egg pet income, multi-mutation stacking & kg weight scaling.
+"""Reference CLI calculator for Steal an Egg pet income, multi-mutation stacking & piecewise kg weight scaling.
 
-Data source: data/mutations.json (CC-BY-4.0, v1.1.0 — 23 tracked mutations incl. Jolly 4.0x)
+Data source: data/mutations.json (CC-BY-4.0, v1.2.0 — 24 tracked mutations incl. Jolly 4.0x & Ad-Watch Copper 2.5x)
 Interactive browser suite: https://playstealanegg.com/calculator
 """
 from __future__ import annotations
@@ -10,6 +10,9 @@ import argparse
 import json
 from pathlib import Path
 
+SOFT_CAP_RATIO = 125.0
+SOFT_CAP_CONST = SOFT_CAP_RATIO ** (13.0 / 60.0)
+
 
 def load_mutations() -> dict[str, dict]:
     data_path = Path(__file__).resolve().parent.parent / "data" / "mutations.json"
@@ -17,6 +20,12 @@ def load_mutations() -> dict[str, dict]:
     out = {"none": {"name": "None", "multiplier": 1.0, "source": "Standard hatch"}}
     for row in payload["mutations"]:
         out[row["key"]] = row
+    out["enchanted-high"] = {
+        "key": "enchanted-high",
+        "name": "Enchanted (High Reported)",
+        "multiplier": 2.85,
+        "source": "Mutation Shrine (upper community-reported value)",
+    }
     return out
 
 
@@ -33,9 +42,15 @@ def calc_stacked_mutations(mults: list[float], mode: str = "additive") -> float:
 
 
 def calc_weight_mult(actual_kg: float, base_kg: float) -> float:
+    """Piecewise community weight scaling with 125x soft-cap (matches GrindMath):
+    ratio <= 125 -> ratio**(37/60); ratio > 125 -> ratio**(2/5) * 125**(13/60).
+    """
     if actual_kg <= 0 or base_kg <= 0:
         return 1.0
-    return (actual_kg / base_kg) ** (37.0 / 60.0)
+    ratio = actual_kg / base_kg
+    if ratio > SOFT_CAP_RATIO:
+        return (ratio ** (2.0 / 5.0)) * SOFT_CAP_CONST
+    return ratio ** (37.0 / 60.0)
 
 
 def calc_income(
@@ -52,7 +67,7 @@ def calc_income(
 
 def main() -> None:
     muts = load_mutations()
-    p = argparse.ArgumentParser(description="Calculate Steal an Egg pet $/sec, multi-mutation stacking & weight ROI.")
+    p = argparse.ArgumentParser(description="Calculate Steal an Egg pet $/sec, multi-mutation stacking & piecewise weight ROI.")
     p.add_argument("--base", type=float, required=True, help="Base pet income ($/sec)")
     p.add_argument("--mutation", action="append", choices=sorted(muts.keys()), help="Mutation key (repeat for stacking)")
     p.add_argument("--stack-mode", choices=["additive", "multiplicative"], default="additive", help="Multi-mutation stacking formula")

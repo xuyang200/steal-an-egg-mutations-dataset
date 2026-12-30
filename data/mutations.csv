@@ -1,24 +1,25 @@
-key,name,multiplier,min_multiplier,max_multiplier,category,source,currency_cost,snowflake_equivalent,natural_chance_pct,evidence_status,verified_date
-jolly,Jolly,4.0,4.0,4.0,Christmas Seasonal,Christmas Admin Abuse gift drops (Dec 24-26 2026) & holiday bundles,Limited holiday drop,,,Community-Reported,2026-12-30
-rainbow,Rainbow,3.5,3.5,3.5,Core Roll,Natural hatch or Fuse Machine,None,,1,Community-Reported,2026-12-30
-aurora,Aurora,3.2,3.2,3.2,Dragon Forge,Dragon Forge (4:1 Mammoth exchange),300 Aurora Fragments,1200 Snowflakes,,Community-Reported,2026-12-30
-frostbite,Frostbite,3.0,3.0,3.0,Dragon Forge,Dragon Forge (2:1 Mammoth exchange),400 Frostbite Fragments,800 Snowflakes,,Community-Reported,2026-12-30
-parasite,Parasite,3.0,3.0,3.0,Event,Parasite Eggs / Hungry Frog event,Event drop,,,Community-Reported,2026-12-30
-candycane,Candycane,3.0,3.0,3.0,Seasonal,Christmas World seasonal event,Seasonal event,,,Community-Reported,2026-12-30
-wanted,Wanted,2.9,2.9,2.9,Workbench,Gunner's Workbench,200 Scrap,,,Community-Reported,2026-12-30
-maple,Maple,2.9,2.9,2.9,Seasonal,Turkey Shop,200 Feathers,,,Community-Reported,2026-12-30
-enchanted,Enchanted,2.8,2.75,2.85,Shrine,Mutation Shrine,Shrine roll,,,Estimated Midpoint,2026-12-30
-arctic,Arctic,2.8,2.8,2.8,Dragon Forge,Dragon Forge (1:1 Mammoth exchange),650 Arctic Fragments,650 Snowflakes,,Community-Reported,2026-12-30
-thunderous,Thunderous,2.75,2.75,2.75,Cave Shop,Stormheart Cave,150 Sparks,,,Community-Reported,2026-12-30
-spectral,Spectral,2.75,2.75,2.75,Event Shop,Halloween / Ghost Shop,500 Souls,,,Community-Reported,2026-12-30
-nitro,Nitro,2.75,2.75,2.75,Event Shop,Race Shop,475 Trophies,,,Community-Reported,2026-12-30
-scrambled,Scrambled,2.75,2.75,2.75,Lab Shop,Dr. Scramble Lab,475 Samples,,,Community-Reported,2026-12-30
-fractured,Fractured,2.75,2.75,2.75,Boss Shop,Rift Boss Shop,Boss exchange,,,Community-Reported,2026-12-30
-golden,Golden,2.5,2.5,2.5,Core Roll,Natural hatch or Fuse Machine,None,,4,Community-Reported,2026-12-30
-spirit-bloom,Spirit Bloom,2.5,2.5,2.5,Incubator,Sakura Incubator (rare bloom),Sakura Incubator,,,Community-Reported,2026-12-30
-dark-matter,Dark Matter,2.5,2.5,2.5,Space Shop,Void / Space vendor,1750 Void Pearls,,,Community-Reported,2026-12-30
-abducted,Abducted,2.5,2.5,2.5,Event Shop,UFO Event,500 UFO Debris,,,Community-Reported,2026-12-30
-blacklisted,Blacklisted,2.5,2.5,2.5,Vendor,Slick Rick special vendor,Special vendor,,,Community-Reported,2026-12-30
-musical,Musical,2.5,2.5,2.5,Event,Concert limited event,Limited event,,,Community-Reported (Disputed),2026-12-30
-bloom,Bloom,1.25,1.25,1.25,Incubator,Sakura Incubator (common bloom),Sakura Incubator,,,Community-Reported,2026-12-30
-silver,Silver,1.2,1.2,1.2,Core Roll,Natural hatch or Fuse Machine,None,,6,Community-Reported,2026-12-30
+key,name,multiplier,min_multiplier,max_multiplier,category,source,currency_cost,snowflake_equivalent,natural_chance_pct,availability_status,evidence_status,verified_date
+jolly,Jolly,4.0,4.0,4.0,Christmas Seasonal,Christmas Admin Abuse gift drops (Dec 24-26 2026) & holiday bundles,Limited holiday drop,,,Limited Seasonal,Community-Reported,2026-12-30
+rainbow,Rainbow,3.5,3.5,3.5,Core Roll,Natural hatch or Fuse Machine,None,,1,Active,Confirmed,2026-12-30
+aurora,Aurora,3.2,3.2,3.2,Dragon Forge,Dragon Forge (4:1 Mammoth exchange),300 Aurora Fragments,1200 Snowflakes,,Event Ended (Dec 26-27 2026),Community-Reported,2026-12-30
+frostbite,Frostbite,3.0,3.0,3.0,Dragon Forge,Dragon Forge (2:1 Mammoth exchange),400 Frostbite Fragments,800 Snowflakes,,Event Ended (Dec 26-27 2026),Community-Reported,2026-12-30
+parasite,Parasite,3.0,3.0,3.0,Event,Parasite Eggs / Hungry Frog event,Event drop,,,Past / Rotating Event,Community-Reported,2026-12-30
+candycane,Candycane,3.0,3.0,3.0,Seasonal,Christmas World seasonal event,Seasonal event,,,Seasonal,Community-Reported,2026-12-30
+wanted,Wanted,2.9,2.9,2.9,Workbench,Gunner's Workbench,200 Scrap,,,Event / Rotating,Community-Reported,2026-12-30
+maple,Maple,2.9,2.9,2.9,Seasonal,Turkey Shop,200 Feathers,,,Seasonal / Expired,Community-Reported,2026-12-30
+arctic,Arctic,2.8,2.8,2.8,Dragon Forge,Dragon Forge (1:1 Mammoth exchange),650 Arctic Fragments,650 Snowflakes,,Event Ended (Dec 26-27 2026),Community-Reported,2026-12-30
+enchanted,Enchanted,2.75,2.75,2.85,Shrine,Mutation Shrine (sources report 2.75x or 2.85x),Shrine roll,,,Active,Disputed Community Range,2026-12-30
+thunderous,Thunderous,2.75,2.75,2.75,Cave Shop,Stormheart Cave,150 Sparks,,,Event / Shop,Community-Reported,2026-12-30
+spectral,Spectral,2.75,2.75,2.75,Event Shop,Halloween / Ghost Shop,500 Souls,,,Seasonal / Expired,Community-Reported,2026-12-30
+nitro,Nitro,2.75,2.75,2.75,Event Shop,Race Shop,475 Trophies,,,Event / Shop,Community-Reported,2026-12-30
+scrambled,Scrambled,2.75,2.75,2.75,Lab Shop,Dr. Scramble Lab,475 Samples,,,Event / Shop,Community-Reported,2026-12-30
+fractured,Fractured,2.75,2.75,2.75,Boss Shop,Rift Boss Shop,Boss exchange,,,Event / Shop,Community-Reported,2026-12-30
+copper,Copper,2.5,2.5,2.5,Ad Watch (Free),Purple Gift icon daily Ad Watch milestones (~30% apply chance),Free Ad Watch,,,Active (Free),Community-Reported,2026-12-30
+dark-matter,Dark Matter,2.5,2.5,2.5,Alien Biome,Permanent Alien Biome Exchange or direct fishing drop (~30% apply chance),1750 Void Pearls,,,Active (Permanent Biome),Community-Reported,2026-12-30
+golden,Golden,2.5,2.5,2.5,Core Roll,Natural hatch or Fuse Machine,None,,4,Active,Confirmed,2026-12-30
+spirit-bloom,Spirit Bloom,2.5,2.5,2.5,Incubator,Sakura Incubator (rare bloom),Sakura Incubator,,,Event / Rotating,Community-Reported,2026-12-30
+abducted,Abducted,2.5,2.5,2.5,Event Shop,UFO Event,500 UFO Debris,,,Seasonal / Rotating,Community-Reported,2026-12-30
+blacklisted,Blacklisted,2.5,2.5,2.5,Vendor,Slick Rick special vendor,Special vendor,,,Limited Vendor,Community-Reported,2026-12-30
+musical,Musical,2.5,2.5,2.5,Event,Concert limited event,Limited event,,,Limited,Community-Reported (Disputed),2026-12-30
+bloom,Bloom,1.25,1.25,1.25,Incubator,Sakura Incubator (common bloom),Sakura Incubator,,,Event / Rotating,Community-Reported,2026-12-30
+silver,Silver,1.2,1.2,1.2,Core Roll,Natural hatch or Fuse Machine,None,,6,Active,Confirmed,2026-12-30

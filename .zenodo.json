@@ -1,8 +1,8 @@
 {
-  "title": "Steal an Egg Mutations & Multipliers Open Dataset (23 Tracked Multipliers, Snowflake Exchange & HTML5 Metadata)",
+  "title": "Steal an Egg Mutations & Multipliers Open Dataset (24 Tracked Multipliers, Piecewise 125x Weight Curve & HTML5 Metadata)",
   "upload_type": "dataset",
-  "version": "1.1.0",
-  "description": "<p>An open, structured CC-BY-4.0 reference dataset (v1.1.0, reviewed December 30, 2026) documenting all <strong>23 tracked Roblox Steal An Egg mutation multipliers</strong> (from Silver 1.2x through Rainbow 3.5x and Christmas Jolly 4.0x), Frozen Mammoth Snowflake exchange rates (1:1 Arctic 650, 2:1 Frostbite 800, 4:1 Aurora 1,200), multi-mutation stacking and non-linear kg weight power-curve formulas, and technical metadata for 6 directly playable HTML5 WebGL browser editions.</p><p><strong>Live Interactive Suite:</strong> <a href=\"https://playstealanegg.com/calculator\">Income &amp; 23-Mutation Calculator</a> | <a href=\"https://playstealanegg.com/calculator/speed\">Speed Calculator</a> | <a href=\"https://playstealanegg.com/calculator/dragon-forge\">Dragon Forge ROI</a> | <a href=\"https://playstealanegg.com/calculator/fuse\">Fuse Calculator</a> | <a href=\"https://playstealanegg.com/changelog\">Patch Changelog</a></p>",
+  "version": "1.2.0",
+  "description": "<p>An open, structured CC-BY-4.0 reference dataset (v1.2.0, reviewed December 30, 2026) documenting all <strong>24 tracked Roblox Steal An Egg mutation multipliers</strong> (from Silver 1.2x and free Ad-Watch Copper 2.5x through Rainbow 3.5x and Christmas Jolly 4.0x), explicit availability status (marking Tundra/Dragon Forge as Event Ended Dec 26-27, 2026), Frozen Mammoth historical Snowflake exchange rates (1:1 Arctic 650, 2:1 Frostbite 800, 4:1 Aurora 1,200), multi-mutation stacking and piecewise 125x soft-cap kg weight formulas, and technical metadata for 6 directly playable HTML5 WebGL browser editions.</p><p><strong>Live Interactive Suite:</strong> <a href=\"https://playstealanegg.com/calculator\">Income &amp; 24-Mutation Calculator</a> | <a href=\"https://playstealanegg.com/calculator/speed\">Speed Calculator</a> | <a href=\"https://playstealanegg.com/calculator/dragon-forge\">Dragon Forge Archive ROI</a> | <a href=\"https://playstealanegg.com/calculator/fuse\">Fuse Calculator</a> | <a href=\"https://playstealanegg.com/changelog\">Patch Changelog &amp; Claim-Level Sources</a></p>",
   "creators": [
     {
       "name": "Play Steal an Egg Team",
@@ -15,6 +15,8 @@
     "game economy",
     "mutation multipliers",
     "jolly 4.0x",
+    "copper 2.5x",
+    "piecewise weight scaling",
     "incremental game math",
     "html5 webgl",
     "open dataset"
