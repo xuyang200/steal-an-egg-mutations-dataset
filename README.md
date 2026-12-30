@@ -2,32 +2,32 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25685715.svg)](https://doi.org/10.5281/zenodo.25685715)
 
-An open, structured, zero-fluff reference dataset of all **22 tracked Steal an Egg mutation multipliers**, fragment/event unlock costs, multiplicative income formulas, and HTML5 browser edition metadata (verified December 27, 2026).
+An open, structured, patch-dated reference dataset (`v1.1.0`, verified **December 30, 2026**) covering all **23 tracked Roblox *Steal An Egg* mutation multipliers** (including the Dec 25 Christmas **`Jolly 4.0x`** drop), Frozen Mammoth Snowflake exchange rates (`1:1`, `2:1`, `4:1`), multi-mutation stacking & `kg` weight power-curve formulas, and technical metadata for 6 standalone HTML5 browser editions.
 
-- **Interactive Web Calculator:** [Play Steal an Egg Income & Mutation Calculator](https://playstealanegg.com/calculator)
-- **Full Mutation & 141-Pet Reference Guide:** [Pets & 22 Mutations Index](https://playstealanegg.com/pets)
+- **Interactive Calculator Suite:** [Income & 23-Mutation Calculator](https://playstealanegg.com/calculator) · [Speed & Treadmill](https://playstealanegg.com/calculator/speed) · [Dragon Forge Snowflake ROI](https://playstealanegg.com/calculator/dragon-forge) · [Fuse Machine Break-Even](https://playstealanegg.com/calculator/fuse)
+- **Full Mutation Index & Patch Changelog:** [Pets & 23 Mutations Guide](https://playstealanegg.com/pets) · [Patch Changelog & Sources](https://playstealanegg.com/changelog)
 - **Free 3D Browser Hub (No Roblox Install):** [Play Steal an Egg Online](https://playstealanegg.com/)
 
 ---
 
-## Repository Contents
+## What Changed in `v1.1.0` (2026-12-30)
 
-| File | Format | Description |
-| --- | --- | --- |
-| `data/mutations.csv` | CSV | Flat table of all 22 verified mutations, multipliers, min/max range, sources, currency costs, and natural hatch odds |
-| `data/mutations.json` | JSON | Machine-readable schema with multiplicative income formula and metadata |
-| `data/browser-editions.json` | JSON | Technical comparison of 6 HTML5 WebGL browser editions and verified promo-code status (`0` active codes as of Dec 27, 2026) |
-| `scripts/calc_income.py` | Python 3 | Zero-dependency reference CLI implementing `Base × Mutation × Size × Boosters` and upgrade ETA |
+- Expanded from 22 → **23 tracked mutations** by adding seasonal **`Jolly (4.0x)`** (Dec 24–26 Christmas Admin Abuse drops & holiday bundles).
+- Added **`snowflake_equivalent`** column (`Arctic 650 ❄️`, `Frostbite 800 ❄️`, `Aurora 1,200 ❄️` at Frozen Mammoth `1:1 / 2:1 / 4:1` exchange rates) and **`evidence_status`** (`Community-Reported` / `Estimated Midpoint`) labels.
+- Corrected `Parasite` event source wording to `Hungry Frog`, updated `browser-editions.json` with the Dec 5 Shop bottom `CODES` box status (`0` active free public codes + `$29.99` Gingerbread Dragon Plush DLC rule), and upgraded `scripts/calc_income.py` with **multi-mutation stacking** (`Additive` / `Multiplicative`) and **actual weight `kg` scaling** `(Actual / Base)^(37/60)`.
 
 ---
 
-## Multiplicative Income Formula
+## Formulas Implemented (`scripts/calc_income.py`)
 
 ```text
+stacked_mutation_additive = 1 + sum(m - 1 for m in unique_mutations)  # e.g. Golden 2.5x + Rainbow 3.5x = 5.0x
+weight_size_factor        = (actual_weight_kg / base_weight_kg) ** (37 / 60)
+
 effective_cash_per_sec =
     base_cash_per_sec
-  * mutation_multiplier
-  * weight_size_multiplier
+  * stacked_mutation_factor
+  * weight_size_factor
   * (2 if cash_pass_2x else 1)
   * (2 if active_boost_2x else 1)
   * (1 + extra_bonus_pct / 100)
@@ -35,39 +35,41 @@ effective_cash_per_sec =
 
 ---
 
-## All 22 Verified Mutations (Summary)
+## All 23 Tracked Mutations (Summary)
 
-| Mutation | Multiplier | Category | Source / Unlock Requirement |
-| --- | ---: | --- | --- |
-| **Rainbow** | `3.5x` | Core Roll | Natural hatch (~1% chance) or Fuse Machine |
-| **Aurora** | `3.2x` | Dragon Forge | 300 Aurora Fragments |
-| **Frostbite** | `3.0x` | Dragon Forge | 400 Frostbite Fragments |
-| **Parasite** | `3.0x` | Event | Parasite Eggs / Hungry Monster event |
-| **Candycane** | `3.0x` | Seasonal | Christmas World seasonal event |
-| **Wanted** | `2.9x` | Workbench | Gunner's Workbench (200 Scrap) |
-| **Maple** | `2.9x` | Seasonal | Turkey Shop (200 Feathers) |
-| **Enchanted** | `2.8x` (`2.75x–2.85x`) | Shrine | Mutation Shrine |
-| **Arctic** | `2.8x` | Dragon Forge | 650 Arctic Fragments |
-| **Thunderous** | `2.75x` | Cave Shop | Stormheart Cave (150 Sparks) |
-| **Spectral** | `2.75x` | Event Shop | Halloween / Ghost Shop (500 Souls) |
-| **Nitro** | `2.75x` | Event Shop | Race Shop (475 Trophies) |
-| **Scrambled** | `2.75x` | Lab Shop | Dr. Scramble Lab (475 Samples) |
-| **Fractured** | `2.75x` | Boss Shop | Rift Boss Shop |
-| **Golden** | `2.5x` | Core Roll | Natural hatch (~4% chance) or Fuse Machine |
-| **Spirit Bloom** | `2.5x` | Incubator | Sakura Incubator (rare bloom) |
-| **Dark Matter** | `2.5x` | Space Shop | 1,750 Void Pearls |
-| **Abducted** | `2.5x` | Event Shop | UFO Event (500 UFO Debris) |
-| **Blacklisted** | `2.5x` | Vendor | Slick Rick special vendor |
-| **Musical** | `2.5x` | Event | Concert limited event |
-| **Bloom** | `1.25x` | Incubator | Sakura Incubator (common bloom) |
-| **Silver** | `1.2x` | Core Roll | Natural hatch (~6% chance) or Fuse Machine |
+| Mutation | Multiplier | Category | Source / Unlock Cost | Evidence |
+| --- | ---: | --- | --- | --- |
+| **Jolly** | `4.0x` | Christmas Seasonal | Dec 24–26 Christmas Admin Abuse drops & holiday bundles | Community-Reported |
+| **Rainbow** | `3.5x` | Core Roll | Natural hatch (~1% est.) or Fuse Machine | Community-Reported |
+| **Aurora** | `3.2x` | Dragon Forge | 300 Aurora Fragments (**1,200 ❄️** at 4:1 Mammoth exchange) | Community-Reported |
+| **Frostbite** | `3.0x` | Dragon Forge | 400 Frostbite Fragments (**800 ❄️** at 2:1 Mammoth exchange) | Community-Reported |
+| **Parasite** | `3.0x` | Event | Parasite Eggs / Hungry Frog event | Community-Reported |
+| **Candycane** | `3.0x` | Seasonal | Christmas World seasonal event | Community-Reported |
+| **Wanted** | `2.9x` | Workbench | Gunner's Workbench (200 Scrap) | Community-Reported |
+| **Maple** | `2.9x` | Seasonal | Turkey Shop (200 Feathers) | Community-Reported |
+| **Enchanted** | `2.8x` (`2.75x–2.85x`) | Shrine | Mutation Shrine | Estimated Midpoint |
+| **Arctic** | `2.8x` | Dragon Forge | 650 Arctic Fragments (**650 ❄️** at 1:1 Mammoth exchange) | Community-Reported |
+| **Thunderous** | `2.75x` | Cave Shop | Stormheart Cave (150 Sparks) | Community-Reported |
+| **Spectral** | `2.75x` | Event Shop | Halloween / Ghost Shop (500 Souls) | Community-Reported |
+| **Nitro** | `2.75x` | Event Shop | Race Shop (475 Trophies) | Community-Reported |
+| **Scrambled** | `2.75x` | Lab Shop | Dr. Scramble Lab (475 Samples) | Community-Reported |
+| **Fractured** | `2.75x` | Boss Shop | Rift Boss Shop | Community-Reported |
+| **Golden** | `2.5x` | Core Roll | Natural hatch (~4% est.) or Fuse Machine | Community-Reported |
+| **Spirit Bloom** | `2.5x` | Incubator | Sakura Incubator (rare bloom) | Community-Reported |
+| **Dark Matter** | `2.5x` | Space Shop | 1,750 Void Pearls | Community-Reported |
+| **Abducted** | `2.5x` | Event Shop | UFO Event (500 UFO Debris) | Community-Reported |
+| **Blacklisted** | `2.5x` | Vendor | Slick Rick special vendor | Community-Reported |
+| **Musical** | `2.5x` | Event | Concert limited event | Community-Reported (Disputed) |
+| **Bloom** | `1.25x` | Incubator | Sakura Incubator (common bloom) | Community-Reported |
+| **Silver** | `1.2x` | Core Roll | Natural hatch (~6% est.) or Fuse Machine | Community-Reported |
 
 ---
 
 ## Quick CLI Usage
 
 ```bash
-python3 scripts/calc_income.py --base 180 --mutation aurora --size 1.5 --pass-2x --target-cost 500000
+# Multi-mutation stacking (Golden + Rainbow additive = 5.0x) + Gingerbread Dragon 17,000 kg vs 8,500 kg base
+python3 scripts/calc_income.py --base 50000000000 --mutation rainbow --mutation golden --actual-kg 17000 --base-kg 8500
 ```
 
 ## License & Citation

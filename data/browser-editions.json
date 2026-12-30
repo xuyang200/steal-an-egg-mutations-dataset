@@ -1,9 +1,12 @@
 {
-  "verified_date": "2026-12-27",
+  "verified_date": "2026-12-30",
   "hub_url": "https://playstealanegg.com/games",
+  "changelog_url": "https://playstealanegg.com/changelog",
   "codes_status": {
-    "roblox_active_codes": 0,
-    "roblox_expired_codes": 0,
+    "roblox_shop_codes_box_added_date": "2026-12-05",
+    "roblox_shop_codes_box_location": "Shop menu bottom (CODES box)",
+    "roblox_active_free_public_codes": 0,
+    "roblox_paid_merch_dlc": "Single-use $29.99 Gingerbread Dragon Plush DLC via Shop -> Featured -> Plush Code (requires PlaySAE portal login within 24h)",
     "browser_text_codes": 0,
     "reference": "https://playstealanegg.com/codes"
   },
@@ -14,6 +17,7 @@
       "orientation": "Portrait & Landscape",
       "pets_or_animals": 141,
       "auto_save": true,
+      "offline_earnings": false,
       "signature_mechanics": ["Rival AI bots", "Speed training", "Character customization", "No Roblox client required"]
     },
     {
@@ -22,6 +26,7 @@
       "orientation": "Landscape",
       "zones": 7,
       "pets_or_animals": "25+",
+      "offline_earnings": false,
       "signature_mechanics": ["7 guarded wildlife territories", "Speed upgrades", "Safe home pen income"]
     },
     {
@@ -29,6 +34,7 @@
       "url": "https://playstealanegg.com/games/obby-eggs-grab-escape",
       "orientation": "Landscape",
       "biomes": 10,
+      "offline_earnings": false,
       "signature_mechanics": ["Gorilla King guardian", "Day-night cycle", "Bat & dynamite defense", "Fusion Machine"]
     },
     {
@@ -45,12 +51,14 @@
       "url": "https://playstealanegg.com/games/steal-all-eggs",
       "orientation": "Portrait & Landscape",
       "languages": 9,
+      "offline_earnings": false,
       "signature_mechanics": ["Dual mode (Steal An Egg + Break An Egg)", "Night Event special eggs", "9 UI languages"]
     },
     {
       "title": "Obby: Steal an Egg - The Great Escape",
       "url": "https://playstealanegg.com/games/obby-steal-an-egg-escape",
       "orientation": "Landscape",
+      "offline_earnings": false,
       "signature_mechanics": ["Treadmill speed upgrades", "Incubator hatching", "Glowing mutated & oversized eggs", "Base defense & leaderboards"]
     }
   ]
