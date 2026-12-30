@@ -1,0 +1,22 @@
+{
+  "dataset_version": "1.2.0",
+  "verified_date": "2026-12-30",
+  "site_url": "https://playstealanegg.com/calculator",
+  "weight_vectors": [
+    { "actual_kg": 17000, "base_kg": 8500, "expected_mult_2dp": "1.53", "regime": "standard_le_125x" },
+    { "actual_kg": 1062500, "base_kg": 8500, "expected_mult_2dp": "19.64", "regime": "boundary_125x" },
+    { "actual_kg": 8500000, "base_kg": 8500, "expected_mult_2dp": "45.12", "regime": "soft_cap_gt_125x" }
+  ],
+  "stacking_vectors": [
+    { "mutations": ["golden", "rainbow"], "mode": "additive", "expected": 5.0 },
+    { "mutations": ["golden", "rainbow"], "mode": "multiplicative", "expected": 8.75 },
+    { "mutations": ["copper", "rainbow"], "mode": "additive", "expected": 5.0 },
+    { "mutations": ["jolly"], "mode": "additive", "expected": 4.0 }
+  ],
+  "fuse_inverse_weight_vectors": [
+    { "sacrificed": 540, "freed_two_slots": 300, "output_base": 420, "expected_min_factor_2dp": "0.57", "expected_base_kg_pct": 40 }
+  ],
+  "speed_raid_vectors": [
+    { "cur_speed": 24, "new_speed": 32, "travel_sec": 24, "fixed_sec": 4, "cur_succ": 80, "new_succ": 88, "egg_val": 15000, "expected_new_loop_sec": 22.0, "expected_extra_raids_hr_1dp": "41.1", "expected_gain_sec_2dp": "171.43" }
+  ]
+}
